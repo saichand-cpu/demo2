@@ -1,0 +1,233 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QNIQUE MMA ACADEMY</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;background:#0a0a0f;color:white;scroll-behavior:smooth;}
+
+/* NAVBAR */
+nav{
+position:fixed;width:100%;top:0;
+display:flex;justify-content:space-between;
+padding:15px 20px;
+background:rgba(0,0,0,0.85);
+z-index:1000;
+}
+
+nav h2{color:red;}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1544739313-3b3f5486b1f3') center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{color:red;font-size:45px;}
+
+.btn{
+padding:10px 20px;
+background:red;
+border:none;
+border-radius:20px;
+color:white;
+cursor:pointer;
+margin-top:15px;
+}
+
+/* CARD */
+.card{
+background:rgba(255,255,255,0.05);
+margin:30px;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+/* FOUNDER */
+.founder img{
+width:250px;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+/* GALLERY */
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+}
+
+.gallery img{
+width:200px;
+border-radius:10px;
+transition:0.3s;
+}
+.gallery img:hover{transform:scale(1.1);}
+
+/* ICON BUTTONS */
+.icon-btn{
+position:fixed;
+right:20px;
+width:55px;
+height:55px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.whatsapp{bottom:20px;}
+.instagram{bottom:90px;}
+.map{bottom:160px;}
+
+.icon-btn img{
+width:30px;
+}
+
+/* MAP */
+iframe{
+width:100%;
+height:300px;
+border:none;
+border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+background:black;
+padding:10px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h2>QNIQUE MMA</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#training">Training</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h1>QNIQUE TAEKWONDO MMA ACADEMY</h1>
+<p>"Be water, my friend."</p>
+<button class="btn" onclick="document.getElementById('form').scrollIntoView()">Join Now</button>
+</section>
+
+<!-- FOUNDER -->
+<section class="card">
+<img src="https://via.placeholder.com/300x350.png?text=Grand+Master+Rajesh">
+<h2>Grand Master Rajesh</h2>
+<p>23+ years of experience building champions.</p>
+</section>
+
+<!-- TRAINING -->
+<section id="training" class="card">
+<h2>Training Programs</h2>
+<p>Karate • Kung Fu • Taekwondo • MMA • Self Defense</p>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+<img src="https://img.freepik.com/free-photo/full-shot-woman-practicing-taekwondo_23-2150260490.jpg">
+<img src="https://p2.piqsels.com/preview/781/379/741/mixed-martial-arts-sport-kick-shooto.jpg">
+<img src="https://cdn.mediaplaynews.com/wp-content/uploads/2023/06/enter-the-dragon_3NDozI.jpg">
+<img src="https://roppongi.fr/wp-content/uploads/Japanese_martial_arts-1024x1024.png">
+</section>
+
+<!-- FORM -->
+<section id="form" class="card">
+<h2>Apply Now</h2>
+
+<form onsubmit="sendWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Name" required><br><br>
+<input type="text" id="age" placeholder="Age" required><br><br>
+<input type="text" id="phone" placeholder="Phone" required><br><br>
+<button class="btn">Apply</button>
+</form>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="card">
+<h2>Contact</h2>
+<p>📞 9133444406</p>
+
+<a href="https://youtube.com/@rajeshmixedmartialartsacademy?si=YHktzZdGmualGUOJ">YouTube</a><br>
+<a href="https://www.instagram.com/unique_taekwondo_martial_arts_?igsh=OXR5eGU5NGxkN3Vw">Instagram</a><br>
+<a href="https://wa.me/919949956971">WhatsApp</a>
+
+<p>
+Hyderabad - 500090
+</p>
+</section>
+
+<!-- MAP EMBED -->
+<section class="card">
+<h2>Our Location</h2>
+<iframe src="https://www.google.com/maps?q=Hyderabad&output=embed"></iframe>
+</section>
+
+<!-- FLOAT ICONS -->
+<a href="https://wa.me/919949956971" class="icon-btn whatsapp">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+</a>
+
+<a href="https://www.instagram.com/unique_taekwondo_martial_arts_" class="icon-btn instagram">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+</a>
+
+<a href="https://maps.app.goo.gl/wTDZwvVKvGnezcVA9" class="icon-btn map">
+<img src="https://cdn-icons-png.flaticon.com/512/684/684908.png">
+</a>
+
+<footer>
+Designed by SAICHAND
+</footer>
+
+<script>
+function sendWhatsApp(){
+let name=document.getElementById("name").value;
+let age=document.getElementById("age").value;
+let phone=document.getElementById("phone").value;
+
+let msg="🔥 NEW APPLICATION 🔥%0AName:"+name+"%0AAge:"+age+"%0APhone:"+phone;
+
+window.open("https://wa.me/919949956971?text="+msg);
+}
+</script>
+
+</body>
+</html>
+```
